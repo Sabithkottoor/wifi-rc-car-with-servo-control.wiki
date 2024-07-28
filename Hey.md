@@ -1,4 +1,6 @@
-RC Car Project using ESP8266 and Servomotor
+
+![IMG_1364](https://github.com/user-attachments/assets/7ea969ca-a25a-459e-842c-4b687eaea867)
+**RC Car Project using ESP8266 and Servomotor**
 Introduction
 In this project, I transformed a damaged RC car into a fully functional, remotely controlled vehicle
 using an ESP8266 microcontroller. Initially, the RC car's front wheels were unable to turn, which
